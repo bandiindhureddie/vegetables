@@ -1,0 +1,526 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/*           --- NAVBAR ---               */
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+}
+nav .nav-items{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+
+}
+nav .links ol{
+    display: flex;
+    justify-content: baseline;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+.nav-items a{
+    text-decoration: none;
+    color: rgb(80, 80, 80);
+    font-size: 1.1rem;
+}
+.nav-items a:hover{
+    color: #ECAD15;
+}
+.nav-items .btn-s{
+    border: none;
+    color: rgb(80, 80, 80);
+    background-color: #FFFFFF;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/*           --- HERO ---               */
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+.slide{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0px;
+    position: relative;
+}
+.slide .info{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    width: 100%;
+    max-width: 500px;
+    padding: 0px 5px;
+}
+.slide .image{
+    max-width: 500px;
+    width: 100%;
+}
+.slide img{
+    width: 100%;
+}
+.slide .info h1{
+    font-size: 5rem;
+}
+.slide .info p{
+    max-width: 450px;
+    line-height: 1.5;
+    font-size: 1.1rem;
+}
+.slide .info .btn{
+    width: 180px;
+    padding: 15px;
+    font-size: 1rem;
+    color: white;
+    border: none;
+    margin: 0px 10px;
+    cursor: pointer;
+}
+.slide .info #btn2:hover{
+    background-color: #EBC30A !important;
+}
+.home .buttons .btn{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    margin: 10px;
+}
+.home .buttons #btn1:hover{
+    background-color: #ECAD15 !important;
+}
+
+/*      ---  SHOP   ---         */
+
+.shop{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+.shop .heading{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.shop .heading h1{
+    font-size: 3rem;
+}
+.shop .info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.shop .info p{
+    font-size: 1.1rem;
+    color: #222;
+    line-height: 1.6;
+    max-width: 500px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.shop .info .btn{
+    width: 180px;
+    padding: 15px;
+    font-size: 1rem;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.shop .info #btn2:hover{
+    background-color: #EBC30A !important;
+}
+
+/*      ---  VEGETABLES   ---         */
+
+.vegetables{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.vegetables .heading{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.vegetables .heading h1{
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+.vegetables .heading p{
+    font-size: 1.1rem;
+    color: #252525;
+}
+.vegetables .busket{
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    gap: 20px;
+    margin: 80px 0px;
+}
+.vegetables .busket .vegetable{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px dotted rgb(80, 80, 80);
+    max-width: 200px;
+    gap: 20px;
+    text-align: center;
+    padding: 20px 0px;
+}
+.vegetable h2{
+    font-size: 1.5rem;
+}
+.vegetable h2 span{
+    color: #ECAD15;
+}
+.vegetable p{
+    font-size: 1.1rem;
+    font-weight: 300;
+    color: #252525;
+}
+.vegetable .v-btn{
+    width: 125px;
+    font-size: 1rem;
+    color: white;
+    background-color: #252525;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.vegetable .v-btn:hover{
+    background-color: #EBC30A;
+}
+.vegetables .btn{
+    width: 180px;
+    padding: 15px;
+    font-size: 1rem;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.vegetables #btn2:hover{
+    background-color: #EBC30A !important;
+}
+
+/*      ---  ABOUT US   ---         */
+
+.about{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.about .heading{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.about .heading h1{
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+.about .info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.about .info p{
+    font-size: 1.1rem;
+    color: #222;
+    line-height: 1.6;
+    max-width: 500px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.about .btn{
+    width: 180px;
+    padding: 15px;
+    font-size: 1rem;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.about #btn2:hover{
+    background-color: #EBC30A !important;
+}
+
+/*      ---  TESTIMONIAL   ---         */
+
+.testimonial{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    position: relative;
+    width: 100%;
+    max-width: 1024px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.testimonial .slide{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.testimonial .heading{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.testimonial .heading h1{
+    font-size: 3rem;
+    margin-bottom: 80px;
+}
+.testimonial .info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.testimonial .info .client{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    width: 420px;
+    height: 150px;
+}
+.testimonial .client .image3{
+    width: 170px;
+    height: 100%;
+}
+.testimonial .client .image3 img{
+    width: 100%;
+    height: 100%;
+}
+.testimonial .client-info{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 10px 20px;
+    height: 100%;  
+}
+.testimonial .client-info p{
+    font-size: 1.2rem;
+}
+.testimonial .info .psg{
+    font-size: 1.1rem;
+    color:#222;
+    max-width: 400px;
+    margin-top: 30px;
+}
+.testimonial .btn{
+    width: 60px;
+    height: 60px;
+    border: none;
+    background-color: #ECAD15;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin: 50px 60px;
+    margin-top: 250px;
+}
+.testimonial .btn a{
+    color: white;
+}
+.testimonial .tomato{
+    position: absolute;
+    left: 100px;
+    top: 30px;
+}
+.testimonial .tomato2{
+    position: absolute;
+    right: 100px;
+    bottom: -150px;
+}
+
+/*      ---  CONTACT US ---        */
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.contact .heading{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.contact .heading h1{
+    font-size: 3rem;
+    margin-bottom: 80px;
+}
+.contact .details{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.contact .form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    gap: 20px;
+    padding: 10px;
+}
+.contact input{
+    width: 100%;
+    height: 50px;
+    font-size: 1.1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 1px solid rgb(200, 200, 200);
+    padding: 10px;
+}
+.contact textarea{
+    width: 100%;
+    height: 150px;
+    font-size: 1.2rem;
+    border: 1px solid rgb(200, 200, 200);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px;
+}
+.contact #btn{
+    width: 150px;
+    border: none;
+    background-color :#EBC30A;
+    border-radius: 40px;
+    font-size: 1.2rem;
+    color: white;
+    cursor: pointer;
+}
+.contact .details .map{
+    width: 500px;
+}
+.contact .map iframe{
+    width: 100%;
+}
+
+/*       --- FOOTER ---        */
+
+footer{
+    background-color: #252525;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+footer .items{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    gap: 180px;
+    padding: 80px 10px;
+}
+footer .items .address{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 10px;
+
+}
+footer .items .social-link{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 10px;
+}
+
+footer .items .email{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 10px;
+}
+footer .items h2{
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: white;
+}
+footer .items a{
+    text-decoration:none;
+    color: white;
+    font-size: 1.2rem;
+    display: flex;
+    gap: 10px;
+}
+footer .items a:hover{
+    color:#ECAD15;
+}
+footer .items i{
+    width: 30px;
+    height: 30px;
+    border: 2px solid rgb(80, 80, 80);
+    font-size: 1rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+}
+footer .email #email{
+    width: 350px;
+    height: 40px;
+    font-size: 1.1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 1px solid rgb(200, 200, 200);
+    padding: 10px;
+}
+footer .items .email #btn{
+    border: none;
+    background-color :#EBC30A;
+    border-radius: 40px;
+    font-size: 1.2rem;
+    color: white;
+    padding: 12px 30px;
+    cursor: pointer;
+}
+
+footer .copy-right{
+    width: 100%;
+    text-align: center;
+    font-size: 1.1rem;
+    color: rgb(80, 80, 80);
+    background-color: white;
+    padding: 15px;
+}
+
